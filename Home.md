@@ -15,29 +15,29 @@
 # Архитектура
 Диаграмма компонентов:
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/316871ac-6dd1-4d5d-92da-40ddd45557c8" />
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/316871ac-6dd1-4d5d-92da-40ddd45557c8" />
 
 Диаграмма классов (вариант Данила):
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/6ef53e3c-48c0-4996-8d12-a33eb63814c1" />
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/6ef53e3c-48c0-4996-8d12-a33eb63814c1" />
 
 Диаграмма классов (вариант Акима):
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/30997333-9086-48e8-92d5-b457fdc0d825" />
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/30997333-9086-48e8-92d5-b457fdc0d825" />
 
 Диаграмма вариантов использования:
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/971a73d6-dc77-4424-b8f7-3584993a3784" />
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/971a73d6-dc77-4424-b8f7-3584993a3784" />
 
 Диаграмма состояний:
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/e38e756c-bf8b-4e70-a0d2-d93c936af4ea" />
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/e38e756c-bf8b-4e70-a0d2-d93c936af4ea" />
 
 Схема интерфейса/IDEF8:
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/6f40a354-2970-404a-8aba-b620dbe87566" />
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/6f40a354-2970-404a-8aba-b620dbe87566" />
 
 Набросок нтерфейса:
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/8b9c8ffc-c886-4c02-88f2-38a32975d641" />
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/8b9c8ffc-c886-4c02-88f2-38a32975d641" />
 

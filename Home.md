@@ -15,7 +15,7 @@
 # Архитектура
 Диаграмма компонентов:
 
-<img width="1280" height="706" alt="image" src="https://github.com/user-attachments/assets/316871ac-6dd1-4d5d-92da-40ddd45557c8" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/316871ac-6dd1-4d5d-92da-40ddd45557c8" />
 
 Диаграмма классов (вариант Данила):
 

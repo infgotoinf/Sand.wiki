@@ -77,9 +77,13 @@ sudo usermod -aG docker USERNAME && newgrp docker
 ```shell
 docker build . -t sand-image
 ```
-5. Run tests from the container
+5. Generate config
 ```shell
-docker run -it sand-image:latest
+docker run -it sand-image:latest cmake -B build 
+```
+6. Build executable
+```shell
+docker run -it sand-image:latest cmake --build build
 ```
 
 

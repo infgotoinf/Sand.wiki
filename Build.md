@@ -70,7 +70,7 @@ git submodule update --init --recursive
 ```
 3. Install docker and add your user to docker group
 ```shell
-apt install docker docker-buildx
+apt install docker.io docker-buildx
 sudo usermod -aG docker USERNAME && newgrp docker
 ```
 4. Install dockerfile

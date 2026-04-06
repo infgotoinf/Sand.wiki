@@ -77,13 +77,9 @@ sudo usermod -aG docker USERNAME && newgrp docker
 ```shell
 docker build . -t sand-image
 ```
-5. Generate config
+5. Generate config and build executable
 ```shell
-docker run -it sand-image:latest cmake -B build 
-```
-6. Build executable
-```shell
-docker run -it sand-image:latest cmake --build build
+docker run -it sand-image:latest bash -c "cmake -B build && cmake --build build"
 ```
 
 

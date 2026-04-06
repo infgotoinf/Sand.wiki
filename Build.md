@@ -1,4 +1,4 @@
-# Build
+# Build executable
 ## NixOS
 1. Clone project's repo
 ```shell
@@ -120,6 +120,7 @@ build/game
 ```
 
 
+# Etc
 ## Tests
 1. Generate build config with BUILD_TESTING enabled
 ```shell

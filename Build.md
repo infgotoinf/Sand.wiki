@@ -60,31 +60,6 @@ build/game
 ```
 
 
-## Docker
-1. Clone project's repo
-```shell
-git clone https://infgotoinf/Sand.git && cd Sand
-```
-2. Install git modules
-```shell
-git submodule update --init --recursive
-```
-3. Install docker and add your user to docker group
-```shell
-apt install docker docker-buildx
-sudo usermod -aG docker USERNAME && newgrp docker
-```
-4. Install dockerfile
-```shell
-docker build . -t sand-image
-```
-<!-- 5. Run game from the container -->
-<!-- > Currently you can't run the game from a Docker container -->
-<!-- ```shell -->
-<!-- docker run sand-image:latest build/Debug/game -->
-<!-- ``` -->
-
-
 ## Windows
 > Alternatevely you can install WSL and follow NixOS, Docker or Linux steps instead.
 
@@ -121,6 +96,30 @@ build/game
 
 
 # Etc
+## Docker
+1. Clone project's repo
+```shell
+git clone https://infgotoinf/Sand.git && cd Sand
+```
+2. Install git modules
+```shell
+git submodule update --init --recursive
+```
+3. Install docker and add your user to docker group
+```shell
+apt install docker docker-buildx
+sudo usermod -aG docker USERNAME && newgrp docker
+```
+4. Install dockerfile
+```shell
+docker build . -t sand-image
+```
+5. Run tests from the container
+```shell
+docker run -it sand-image:latest
+```
+
+
 ## Tests
 1. Generate build config with BUILD_TESTING enabled
 ```shell

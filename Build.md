@@ -26,7 +26,7 @@ build/game
 ```
 
 
-## Debian based Linux distribution (Ubuntu, Mint)
+## Debian based Linux distribution
 1. Install dependences
 <!-- https://wiki.libsdl.org/SDL3/README-linux -->
 ```shell

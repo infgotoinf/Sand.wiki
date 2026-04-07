@@ -139,7 +139,7 @@ ctest --test-dir build
 
 
 ## Documentation
-0. Istall dependences
+0. Install dependences
 ```shell
 apt install doxygen graphviz plantuml default-jdk
 ```

@@ -70,7 +70,7 @@
 
 Схема интерфейса/IDEF8:
 
-<img width="75%" alt="image" src="https://github.com/user-attachments/assets/6f40a354-2970-404a-8aba-b620dbe87566" />
+<img width="75%" alt="image" src="https://github.com/user-attachments/assets/cf78760b-e9c9-4efd-94fc-d6302e0cf0c6" />
 
 Набросок нтерфейса:
 
